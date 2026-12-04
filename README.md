@@ -2,7 +2,7 @@
   <samp>
     <span>software engineer • </span>
     <span>backend • </span>
-    <span>learning AI engineering</span>
+    <span> AI engineering</span>
   </samp>
 </p>
 <p align="center">
